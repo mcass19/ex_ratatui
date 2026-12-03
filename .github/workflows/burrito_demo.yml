@@ -82,7 +82,7 @@ jobs:
 
       - uses: erlef/setup-beam@v1
         with:
-          otp-version: "28.2"
+          otp-version: "28.5.0.6"
           elixir-version: "1.18"
 
       - uses: mlugg/setup-zig@v2
