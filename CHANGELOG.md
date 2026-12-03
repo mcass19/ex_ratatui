@@ -8,6 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- **Erlang/OTP 26 is no longer tested.** OTP 26 is end-of-life and gets no security fixes, so the supported range is now OTP 27 – 29 and CI runs Elixir 1.17 on OTP 27. The NIF 2.16 build still ships, so nothing changes for an app still on OTP 26.
+
 - **`mix ex_ratatui.gen.burrito --ci github` pins OTP 28.5.0.6.** The scaffolded workflow bundled OTP 28.2, which predates this year's Erlang security fixes. 28.5.0.6 is the newest release Burrito serves a runtime for.
 
 ## [0.21.0] - 2026-11-16

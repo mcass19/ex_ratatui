@@ -17,7 +17,7 @@ Erlang and Gleam projects install differently; see [Erlang and Gleam](../runtime
 ## Requirements
 
 - Elixir 1.17+
-- Erlang/OTP 26 – 29
+- Erlang/OTP 27 – 29
 
 ## Precompiled platforms
 
@@ -28,7 +28,7 @@ Erlang and Gleam projects install differently; see [Erlang and Gleam](../runtime
 | macOS | x86_64, aarch64 |
 | Windows | x86_64 (MSVC and GNU) |
 
-Each comes for NIF versions 2.16 (OTP 26), 2.17 (OTP 27 and 28), and 2.18 (OTP 29).
+Each comes for NIF versions 2.17 (OTP 27 and 28) and 2.18 (OTP 29). A 2.16 build still ships for OTP 26, which is end-of-life and no longer tested.
 
 The Linux glibc binaries are built against old C libraries on purpose, and the release refuses to publish one that needs more: glibc 2.28 for aarch64, armv6, and riscv64 (so they load on Nerves systems and older distributions), and glibc 2.35 for x86_64.
 
